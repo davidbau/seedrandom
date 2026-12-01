@@ -53,6 +53,10 @@ console.log(Math.random());          // Always 0.3752569768646784
 
 ```
 
+For the default generator, `myrng()`, `myrng.double()`, and
+`myrng.quick()` return a number greater than or equal to 0 and less than 1.
+`myrng.int32()` returns an integer from -2147483648 to 2147483647, inclusive.
+
 **Note**: calling `Math.seedrandom('constant')` without `new` will make
 `Math.random()` predictable globally, which is intended to be useful for
 derandomizing code for testing, but should not be done in a production library.
